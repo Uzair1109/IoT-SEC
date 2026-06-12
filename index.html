@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Security Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar-panel">
+            <div class="logo-area">IoT-SEC Gateway</div>
+            <nav class="nav-links">
+                <a href="#" class="nav-item active">Overview</a>
+                <a href="#" class="nav-item">Device Map</a>
+                <a href="#" class="nav-item">Incidents</a>
+                <a href="#" class="nav-item">System Logs</a>
+            </nav>
+        </aside>
+
+        <main class="main-dashboard">
+            <header class="top-nav">
+                <h1>Security Console</h1>
+                <div id="global-status" class="status-pill pill-secure">System Normal</div>
+            </header>
+
+            <section class="card-row">
+                <div class="metric-card">
+                    <span class="card-label">Monitored Endpoints</span>
+                    <div id="count-endpoints" class="card-value">0</div>
+                </div>
+                <div class="metric-card">
+                    <span class="card-label">Active Anomalies</span>
+                    <div id="count-threats" class="card-value text-green">0</div>
+                </div>
+                <div class="metric-card">
+                    <span class="card-label">Network Throughput</span>
+                    <div id="count-traffic" class="card-value">0.0 Gbps</div>
+                </div>
+            </section>
+
+            <section class="console-box">
+                <h2>Live Device Integrity Streams</h2>
+                <div id="log-stream-container" class="stream-container">
+                    </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
